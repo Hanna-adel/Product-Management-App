@@ -1,0 +1,144 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "laptop",
+      "category": "Electronics",
+      "price": 15000,
+      "description": "High-performance laptop for work and gaming"
+    },
+    {
+      "id": "2",
+      "title": "Smartphone",
+      "category": "Electronics",
+      "price": 8000,
+      "description": "Latest model smartphone with OLED display"
+    },
+    {
+      "id": "4",
+      "title": "Office Chair",
+      "category": "Furniture",
+      "price": 3000,
+      "description": "Ergonomic office chair with lumbar support"
+    },
+    {
+      "id": "5",
+      "title": "Backpack",
+      "category": "Accessories",
+      "price": 700,
+      "description": "Durable backpack for travel and school"
+    },
+    {
+      "id": "6",
+      "title": "Smartwatch",
+      "category": "Electronics",
+      "price": 2500,
+      "description": "Smartwatch with heart rate monitor and GPS"
+    },
+    {
+      "id": "7",
+      "title": "Coffee Maker",
+      "category": "Appliances",
+      "price": 1800,
+      "description": "Automatic coffee maker with timer"
+    },
+    {
+      "id": "8",
+      "title": "Running Shoes",
+      "category": "Sportswear",
+      "price": 1200,
+      "description": "Lightweight running shoes for men and women"
+    },
+    {
+      "id": "9",
+      "title": "LED Desk Lamp",
+      "category": "Home",
+      "price": 500,
+      "description": "Adjustable LED desk lamp with touch control"
+    },
+    {
+      "id": "10",
+      "title": "Bluetooth Speaker",
+      "category": "Electronics",
+      "price": 1500,
+      "description": "Portable speaker with deep bass"
+    },
+    {
+      "id": "11",
+      "title": "Tablet",
+      "category": "Electronics",
+      "price": 9000,
+      "description": "High-resolution tablet for work and entertainment"
+    },
+    {
+      "id": "12",
+      "title": "Gaming Mouse",
+      "category": "Accessories",
+      "price": 800,
+      "description": "Ergonomic mouse with programmable buttons"
+    },
+    {
+      "id": "13",
+      "title": "Refrigerator",
+      "category": "Appliances",
+      "price": 12000,
+      "description": "Energy-efficient double-door refrigerator"
+    },
+    {
+      "id": "14",
+      "title": "Microwave Oven",
+      "category": "Appliances",
+      "price": 3500,
+      "description": "Compact microwave with multiple modes"
+    },
+    {
+      "id": "15",
+      "title": "Yoga Mat",
+      "category": "Sportswear",
+      "price": 400,
+      "description": "Non-slip yoga mat for home workouts"
+    },
+    {
+      "id": "16",
+      "title": "Electric Kettle",
+      "category": "Appliances",
+      "price": 600,
+      "description": "Quick-boil electric kettle with auto shut-off"
+    },
+    {
+      "id": "17",
+      "title": "Desk Organizer",
+      "category": "Home",
+      "price": 300,
+      "description": "Multi-compartment organizer for office supplies"
+    },
+    {
+      "id": "18",
+      "title": "Sneakers",
+      "category": "Sportswear",
+      "price": 1100,
+      "description": "Stylish sneakers for everyday wear"
+    },
+    {
+      "id": "19",
+      "title": "Digital Camera",
+      "category": "Electronics",
+      "price": 8500,
+      "description": "Compact digital camera with high zoom"
+    },
+    {
+      "id": "20",
+      "title": "Bookshelf",
+      "category": "Furniture",
+      "price": 2500,
+      "description": "Wooden bookshelf with multiple shelves"
+    },
+    {
+      "id": "4304",
+      "title": "Nike Air Max",
+      "category": "Footwear",
+      "description": "Comfortable and stylish sneakers for everyday wear.",
+      "price": 2500
+    }
+  ]
+}
